@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: empty metrics
+ok 1 - empty metrics
+  ---
+  duration_ms: 2.272337
+  type: 'test'
+  ...
+# Subtest: CSAT and backlog
+ok 2 - CSAT and backlog
+  ---
+  duration_ms: 0.293615
+  type: 'test'
+  ...
+# Subtest: resolution requires note
+ok 3 - resolution requires note
+  ---
+  duration_ms: 0.37784
+  type: 'test'
+  ...
+# Subtest: resolution updates status
+ok 4 - resolution updates status
+  ---
+  duration_ms: 0.268467
+  type: 'test'
+  ...
+# Subtest: duplicate resolution rejected
+ok 5 - duplicate resolution rejected
+  ---
+  duration_ms: 0.171424
+  type: 'test'
+  ...
+# Subtest: grounded suggestion
+ok 6 - grounded suggestion
+  ---
+  duration_ms: 0.288388
+  type: 'test'
+  ...
+# Subtest: unknown category abstains
+ok 7 - unknown category abstains
+  ---
+  duration_ms: 0.18927
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 107.318401
